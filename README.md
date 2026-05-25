@@ -42,12 +42,16 @@
 
 ---
 
-### Stats
+### Languages
 
 <div align="center">
 
-<img height="155" src="https://github-readme-stats.vercel.app/api?username=Hopu-dev&show_icons=true&theme=github_dark&hide_border=true&count_private=true&icon_color=7C3AED&title_color=7C3AED" />
-<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hopu-dev&layout=compact&theme=github_dark&hide_border=true&title_color=7C3AED" />
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+
+<sub>Stats updating as contributions grow.</sub>
 
 </div>
 
